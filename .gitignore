@@ -1,0 +1,10 @@
+# build output and runtime DLL
+*.exe
+*.dll
+*.o
+
+# autotest screenshots, demo recordings, logs
+*.bmp
+*.mp4
+*.wav
+*.txt
